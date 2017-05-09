@@ -20,6 +20,10 @@ Here is the algorithm and rules to the stoplight used in the project. The Finite
 + **carDetect** -> This state changes the LEDs to correct setting and sets up the time variable. The next state = carTimer.
 + **carTimer** -> Thus state is started because there was another car detected. It restarts the 6 seconds greenLight timer. The next state = yellowLight. 
 
+
+![FSM](https://raw.githubusercontent.com/brumfijd/387_StopLight/master/FSM.jpg)
+
+
 ### Timer rules
 
 + Red light         = 9 seconds
