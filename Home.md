@@ -2,7 +2,12 @@
 
 ## ECE 387 Embedded System Design Project by Jacob Brumfield
 
+
 For the Final Project of ECE 387, I decided to work on the famous stoplight problem. Going in, I planned on using multiple ultrasonic sensors, multiple push buttons, and colored LEDs that match the stoplight. For the project, the LEDs would ultimately determine what direct cars would be allowed to go, the push buttons would indicate that there is a pedestrian, and finally the ultrasonic sensor would indicate there is a car stopped at the light. The ultrasonic sensors would be there to control the flow of the traffic. To make sure I had my own and unique stoplight problem, I decided to come up with my own algorithm for it that would be different from any one else that had code or examples online. To start, I listed out multiple rules and guidelines to the stoplight that I wanted to implement that included having a left turn signal, timers, and a distance that triggered the ultrasonic sensor to detect cars. I always included how the push buttons effected the timers to the stoplight.
+
+
+[Link to the Stop Light video on youtube](https://www.youtube.com/watch?v=Oozgo6RZr7o&feature=youtu.be)
+
 
 ## PARTS
 + UltraSonic Sensor
