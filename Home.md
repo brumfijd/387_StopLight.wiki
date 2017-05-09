@@ -1,5 +1,7 @@
 # STOP LIGHT SYSTEM
 
+# NOT FINISHED WITH WIKI YET....
+
 ## ECE 387 Embedded System Design Project by Jacob Brumfield
 
 
