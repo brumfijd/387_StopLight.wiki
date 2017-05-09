@@ -1,6 +1,6 @@
 # STOP LIGHT SYSTEM
 
-# NOT FINISHED WITH WIKI YET....
+![Project](https://raw.githubusercontent.com/brumfijd/387_StopLight/master/IMG_1185.jpg)
 
 ## ECE 387 Embedded System Design Project by Jacob Brumfield
 
@@ -21,7 +21,12 @@ For the Final Project of ECE 387, I decided to work on the famous stoplight prob
 
 ### THE EVOLUTION
 
-My first idea was very ambition in terms of code, functions, and parts. I wanted four ultrasonic sensor, four push buttons, and piezo speakers to indicate when pedestrians can walk. However, like every project, I had to adapt to the limitations I dealt with. To go further into what the original plan was, I was going to make this stoplight with interrupts and a finite state machine. The pushbuttons would trigger the interrupts from the pedestrians and the finite state machine would be controlled by a timer. Due to coding issues and restrictions, I ended up using just one really large finite state machine.
+My first idea was very ambition in terms of code, functions, and parts. I wanted four ultrasonic sensor, four push buttons, and piezo speakers to indicate when pedestrians can walk. However, like every project, I had to adapt to the limitations I dealt with. To go further into what the original plan was, I was going to make this stoplight with interrupts and a finite state machine. The pushbuttons would trigger the interrupts from the pedestrians and the finite state machine would be controlled by a timer. Due to coding issues and restrictions, I ended up using just one really large finite state machine. From here, I made multiple states that did minor tasks to keep things simple and organized. There was a state that set up conditions; for example, it would set the correct LEDs on and off and it would set a timer variable up. The next state would be full of if statements and constantly check a timer. This finite state machine ended up being 15 states long and ran through multiple scenarios. It dealt with red lights, green lights, yellow lights, pedestrians, and a left turn signal. 
+
+Since I ran out of digital pins in the Arduino, I was forced to include a second micro controller. I had to relay data over from the second Arduino to the first one. I ultimately ended up with 12 LEDs, 2 push buttons, and 1 UltraSonic sensor. I decided to make one main road and one side road. In the code, the main road is considered to be the north and south direction. This direction would be in charge of the ultrasonic sensor sending data if there was a car still present. All this was change to the project was mainly based upon available digital pins and convenience to the bread board positioning. 
+
+
+![top view](https://raw.githubusercontent.com/brumfijd/387_StopLight/master/IMG_1184.jpg)
 
 
 ### LIMITATIONS TO THE PROJECT
