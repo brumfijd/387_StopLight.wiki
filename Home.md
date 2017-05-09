@@ -1,6 +1,22 @@
 # STOP LIGHT SYSTEM
 
-## 387 Embedded System Design Project by Jacob Brumfield
+## ECE 387 Embedded System Design Project by Jacob Brumfield
 
-Finishing... 
+For the Final Project of ECE 387, I decided to work on the famous stoplight problem. Going in, I planned on using multiple ultrasonic sensors, multiple push buttons, and colored LEDs that match the stoplight. For the project, the LEDs would ultimately determine what direct cars would be allowed to go, the push buttons would indicate that there is a pedestrian, and finally the ultrasonic sensor would indicate there is a car stopped at the light. The ultrasonic sensors would be there to control the flow of the traffic. To make sure I had my own and unique stoplight problem, I decided to come up with my own algorithm for it that would be different from any one else that had code or examples online. To start, I listed out multiple rules and guidelines to the stoplight that I wanted to implement that included having a left turn signal, timers, and a distance that triggered the ultrasonic sensor to detect cars. I always included how the push buttons effected the timers to the stoplight.
 
+## PARTS
++ UltraSonic Sensor
++ LEDs (Green, Yellow, Red)
++ push buttons
++ Wires
++ 330 Ohm Resistors
++ 10k Ohm Resistors
+
+### THE EVOLUTION
+
+My first idea was very ambition in terms of code, functions, and parts. I wanted four ultrasonic sensor, four push buttons, and piezo speakers to indicate when pedestrians can walk. However, like every project, I had to adapt to the limitations I dealt with. To go further into what the original plan was, I was going to make this stoplight with interrupts and a finite state machine. The pushbuttons would trigger the interrupts from the pedestrians and the finite state machine would be controlled by a timer. Due to coding issues and restrictions, I ended up using just one really large finite state machine.
+
+
+### LIMITATIONS TO THE PROJECT
+
+Unfortunately, I had to deal with multiple limitations to this project that I did not originally account for. The project demanded multiple functionalities and wires. One of the most basic challenges to this project was the architecture of the pieces on a bread board. I had a very difficult time placing LEDs, PushButtons, and UltraSonic sensors around on breadboards that would make the project physically look like a stop light. Another challenge I faced early on, was digital pins on the Arduino Uno, micro controller. I first planned on wiring 12 different LEDs to the Arduino Uno because each direction needed 3 LEDs and each LED needs a signal pin connected to the micro controller. With this strategy, I ran out of space on the Arduino Uno extremely quickly. To fix this problem, I hooked up the north and south lights together and the east and west lights together. This cut the digital pin usage in half and opened up pins for the push buttons and UltraSonic sensor. Another limitation was my failed attempt to work an interrupt. I found it very difficult to use the interrupts and the state machines together. There may be a simple solution; however, I could not code it correctly and had to get rid of the interrupts completely. The final problem I had was receiving false data from the push buttons which cause the stoplight to move to wrong states at wrong times. 
