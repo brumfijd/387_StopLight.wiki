@@ -2,6 +2,8 @@
 
 # StopLight Code (Main Code)
 
+Here is the main code to the stoplight project. This code the power house to the finite state machine. As you go through this code, you will be able to detect there being 15 states, 7 time standards to the algorithm, 2 push buttons, 6 pin assignments to the LEDS, and other important variables used throughout. This coding was a difficult aspect to this project. The finite state machines included timers and variables that allowed states to change. The reason behind multiple states is because the timer. The challenge behind that is setting a variable to the local time and then using that variable in the next state. If the variable was set to the time inside each state, it would essentially act as an infinite loop. However, in this code, I used Arduino's "millis()" function. This function is strong in terms of demoing in class or up for two days. However, it will top out and stop after roughly 50 hours. This is not optimal for a real stoplight since it would have to be reset every 2 days.
+
     /*
      * JACOB BRUMFIELD
      * ECE 387 Individual Project
@@ -14,6 +16,7 @@
 
     int nsWalkWay1 = 6;
     int ewWalkWay1 = 4;
+
     int ewRED = 13;
     int ewYELLOW = 12;
     int ewGREEN = 11;
